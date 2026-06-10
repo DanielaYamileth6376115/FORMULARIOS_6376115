@@ -1,0 +1,16 @@
+﻿<Application x:Class="DashboardSelectos_6376115.App"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             StartupUri="MainWindow.xaml">
+    <Application.Resources>
+
+        <Style x:Key="CardStyle" TargetType="Border">
+            <Setter Property="Background"       Value="White"/>
+            <Setter Property="CornerRadius"     Value="8"/>
+            <Setter Property="Padding"          Value="14"/>
+            <Setter Property="BorderThickness"  Value="1"/>
+            <Setter Property="BorderBrush"      Value="#FFCDD5"/>
+        </Style>
+
+    </Application.Resources>
+</Application>

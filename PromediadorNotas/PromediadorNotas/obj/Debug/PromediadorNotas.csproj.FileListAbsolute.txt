@@ -1,0 +1,10 @@
+C:\Users\rodri\Desktop\3° DS A\Prof. Javier\MODULO I\FORMULARIOS\PromediadorNotas\PromediadorNotas\bin\Debug\PromediadorNotas.exe.config
+C:\Users\rodri\Desktop\3° DS A\Prof. Javier\MODULO I\FORMULARIOS\PromediadorNotas\PromediadorNotas\bin\Debug\PromediadorNotas.exe
+C:\Users\rodri\Desktop\3° DS A\Prof. Javier\MODULO I\FORMULARIOS\PromediadorNotas\PromediadorNotas\bin\Debug\PromediadorNotas.pdb
+C:\Users\rodri\Desktop\3° DS A\Prof. Javier\MODULO I\FORMULARIOS\PromediadorNotas\PromediadorNotas\obj\Debug\PromediadorNotas.csproj.AssemblyReference.cache
+C:\Users\rodri\Desktop\3° DS A\Prof. Javier\MODULO I\FORMULARIOS\PromediadorNotas\PromediadorNotas\obj\Debug\PromediadorNotas.Form1.resources
+C:\Users\rodri\Desktop\3° DS A\Prof. Javier\MODULO I\FORMULARIOS\PromediadorNotas\PromediadorNotas\obj\Debug\PromediadorNotas.Properties.Resources.resources
+C:\Users\rodri\Desktop\3° DS A\Prof. Javier\MODULO I\FORMULARIOS\PromediadorNotas\PromediadorNotas\obj\Debug\PromediadorNotas.csproj.GenerateResource.cache
+C:\Users\rodri\Desktop\3° DS A\Prof. Javier\MODULO I\FORMULARIOS\PromediadorNotas\PromediadorNotas\obj\Debug\PromediadorNotas.csproj.CoreCompileInputs.cache
+C:\Users\rodri\Desktop\3° DS A\Prof. Javier\MODULO I\FORMULARIOS\PromediadorNotas\PromediadorNotas\obj\Debug\PromediadorNotas.exe
+C:\Users\rodri\Desktop\3° DS A\Prof. Javier\MODULO I\FORMULARIOS\PromediadorNotas\PromediadorNotas\obj\Debug\PromediadorNotas.pdb

@@ -1,0 +1,10 @@
+C:\Users\rodri\Desktop\3° DS A\Prof. Javier\MODULO I\FORMULARIOS\CalculadoraIVA_6376115\CalculadoraIVA_6376115\bin\Debug\CalculadoraIVA_6376115.exe.config
+C:\Users\rodri\Desktop\3° DS A\Prof. Javier\MODULO I\FORMULARIOS\CalculadoraIVA_6376115\CalculadoraIVA_6376115\bin\Debug\CalculadoraIVA_6376115.exe
+C:\Users\rodri\Desktop\3° DS A\Prof. Javier\MODULO I\FORMULARIOS\CalculadoraIVA_6376115\CalculadoraIVA_6376115\bin\Debug\CalculadoraIVA_6376115.pdb
+C:\Users\rodri\Desktop\3° DS A\Prof. Javier\MODULO I\FORMULARIOS\CalculadoraIVA_6376115\CalculadoraIVA_6376115\obj\Debug\CalculadoraIVA_6376115.csproj.AssemblyReference.cache
+C:\Users\rodri\Desktop\3° DS A\Prof. Javier\MODULO I\FORMULARIOS\CalculadoraIVA_6376115\CalculadoraIVA_6376115\obj\Debug\CalculadoraIVA_6376115.Form1.resources
+C:\Users\rodri\Desktop\3° DS A\Prof. Javier\MODULO I\FORMULARIOS\CalculadoraIVA_6376115\CalculadoraIVA_6376115\obj\Debug\CalculadoraIVA_6376115.Properties.Resources.resources
+C:\Users\rodri\Desktop\3° DS A\Prof. Javier\MODULO I\FORMULARIOS\CalculadoraIVA_6376115\CalculadoraIVA_6376115\obj\Debug\CalculadoraIVA_6376115.csproj.GenerateResource.cache
+C:\Users\rodri\Desktop\3° DS A\Prof. Javier\MODULO I\FORMULARIOS\CalculadoraIVA_6376115\CalculadoraIVA_6376115\obj\Debug\CalculadoraIVA_6376115.csproj.CoreCompileInputs.cache
+C:\Users\rodri\Desktop\3° DS A\Prof. Javier\MODULO I\FORMULARIOS\CalculadoraIVA_6376115\CalculadoraIVA_6376115\obj\Debug\CalculadoraIVA_6376115.exe
+C:\Users\rodri\Desktop\3° DS A\Prof. Javier\MODULO I\FORMULARIOS\CalculadoraIVA_6376115\CalculadoraIVA_6376115\obj\Debug\CalculadoraIVA_6376115.pdb

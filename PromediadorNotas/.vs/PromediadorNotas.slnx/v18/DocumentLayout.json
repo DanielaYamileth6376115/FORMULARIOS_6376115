@@ -1,0 +1,73 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\rodri\\Desktop\\3\u00B0 DS A\\Prof. Javier\\MODULO I\\FORMULARIOS\\PromediadorNotas\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B8313AC9-2799-48FF-9699-465A9AF32958}|PromediadorNotas\\PromediadorNotas.csproj|c:\\users\\rodri\\desktop\\3\u00B0 ds a\\prof. javier\\modulo i\\formularios\\promediadornotas\\promediadornotas\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{B8313AC9-2799-48FF-9699-465A9AF32958}|PromediadorNotas\\PromediadorNotas.csproj|solutionrelative:promediadornotas\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B8313AC9-2799-48FF-9699-465A9AF32958}|PromediadorNotas\\PromediadorNotas.csproj|C:\\Users\\rodri\\Desktop\\3\u00B0 DS A\\Prof. Javier\\MODULO I\\FORMULARIOS\\PromediadorNotas\\promediadornotas\\promediomateria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B8313AC9-2799-48FF-9699-465A9AF32958}|PromediadorNotas\\PromediadorNotas.csproj|solutionrelative:promediadornotas\\promediomateria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B8313AC9-2799-48FF-9699-465A9AF32958}|PromediadorNotas\\PromediadorNotas.csproj|C:\\Users\\rodri\\Desktop\\3\u00B0 DS A\\Prof. Javier\\MODULO I\\FORMULARIOS\\PromediadorNotas\\promediadornotas\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B8313AC9-2799-48FF-9699-465A9AF32958}|PromediadorNotas\\PromediadorNotas.csproj|solutionrelative:promediadornotas\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\rodri\\Desktop\\3\u00B0 DS A\\Prof. Javier\\MODULO I\\FORMULARIOS\\PromediadorNotas\\PromediadorNotas\\Form1.cs",
+              "RelativeDocumentMoniker": "PromediadorNotas\\Form1.cs",
+              "ToolTip": "C:\\Users\\rodri\\Desktop\\3\u00B0 DS A\\Prof. Javier\\MODULO I\\FORMULARIOS\\PromediadorNotas\\PromediadorNotas\\Form1.cs",
+              "RelativeToolTip": "PromediadorNotas\\Form1.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAQwB8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-05T03:09:15.317Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "PromedioMateria.cs",
+              "DocumentMoniker": "C:\\Users\\rodri\\Desktop\\3\u00B0 DS A\\Prof. Javier\\MODULO I\\FORMULARIOS\\PromediadorNotas\\PromediadorNotas\\PromedioMateria.cs",
+              "RelativeDocumentMoniker": "PromediadorNotas\\PromedioMateria.cs",
+              "ToolTip": "C:\\Users\\rodri\\Desktop\\3\u00B0 DS A\\Prof. Javier\\MODULO I\\FORMULARIOS\\PromediadorNotas\\PromediadorNotas\\PromedioMateria.cs",
+              "RelativeToolTip": "PromediadorNotas\\PromedioMateria.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-05T03:02:58.855Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\rodri\\Desktop\\3\u00B0 DS A\\Prof. Javier\\MODULO I\\FORMULARIOS\\PromediadorNotas\\PromediadorNotas\\Form1.cs",
+              "RelativeDocumentMoniker": "PromediadorNotas\\Form1.cs",
+              "ToolTip": "C:\\Users\\rodri\\Desktop\\3\u00B0 DS A\\Prof. Javier\\MODULO I\\FORMULARIOS\\PromediadorNotas\\PromediadorNotas\\Form1.cs [Dise\u00F1o]",
+              "RelativeToolTip": "PromediadorNotas\\Form1.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-05T02:50:04.857Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

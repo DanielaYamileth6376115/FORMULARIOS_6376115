@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "CotizadorCAESS_6376115/1.0.0": {
+        "runtime": {
+          "CotizadorCAESS_6376115.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "CotizadorCAESS_6376115/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

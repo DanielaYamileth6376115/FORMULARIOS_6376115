@@ -1,0 +1,125 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\rodri\\Desktop\\3\u00B0 DS A\\Prof. Javier\\MODULO I\\FORMULARIOS\\AgendaINCL_6376115\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{776B86CA-6D45-4813-A708-A9733945E532}|AgendaINCL_6376115\\AgendaINCL_6376115.csproj|c:\\users\\rodri\\desktop\\3\u00B0 ds a\\prof. javier\\modulo i\\formularios\\agendaincl_6376115\\agendaincl_6376115\\viewmodels\\mainviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{776B86CA-6D45-4813-A708-A9733945E532}|AgendaINCL_6376115\\AgendaINCL_6376115.csproj|solutionrelative:agendaincl_6376115\\viewmodels\\mainviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{776B86CA-6D45-4813-A708-A9733945E532}|AgendaINCL_6376115\\AgendaINCL_6376115.csproj|c:\\users\\rodri\\desktop\\3\u00B0 ds a\\prof. javier\\modulo i\\formularios\\agendaincl_6376115\\agendaincl_6376115\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{776B86CA-6D45-4813-A708-A9733945E532}|AgendaINCL_6376115\\AgendaINCL_6376115.csproj|solutionrelative:agendaincl_6376115\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{776B86CA-6D45-4813-A708-A9733945E532}|AgendaINCL_6376115\\AgendaINCL_6376115.csproj|c:\\users\\rodri\\desktop\\3\u00B0 ds a\\prof. javier\\modulo i\\formularios\\agendaincl_6376115\\agendaincl_6376115\\models\\contacto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{776B86CA-6D45-4813-A708-A9733945E532}|AgendaINCL_6376115\\AgendaINCL_6376115.csproj|solutionrelative:agendaincl_6376115\\models\\contacto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{776B86CA-6D45-4813-A708-A9733945E532}|AgendaINCL_6376115\\AgendaINCL_6376115.csproj|c:\\users\\rodri\\desktop\\3\u00B0 ds a\\prof. javier\\modulo i\\formularios\\agendaincl_6376115\\agendaincl_6376115\\agendaincl_6376115.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{776B86CA-6D45-4813-A708-A9733945E532}|AgendaINCL_6376115\\AgendaINCL_6376115.csproj|solutionrelative:agendaincl_6376115\\agendaincl_6376115.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{776B86CA-6D45-4813-A708-A9733945E532}|AgendaINCL_6376115\\AgendaINCL_6376115.csproj|c:\\users\\rodri\\desktop\\3\u00B0 ds a\\prof. javier\\modulo i\\formularios\\agendaincl_6376115\\agendaincl_6376115\\commands\\relaycommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{776B86CA-6D45-4813-A708-A9733945E532}|AgendaINCL_6376115\\AgendaINCL_6376115.csproj|solutionrelative:agendaincl_6376115\\commands\\relaycommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{776B86CA-6D45-4813-A708-A9733945E532}|AgendaINCL_6376115\\AgendaINCL_6376115.csproj|c:\\users\\rodri\\desktop\\3\u00B0 ds a\\prof. javier\\modulo i\\formularios\\agendaincl_6376115\\agendaincl_6376115\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{776B86CA-6D45-4813-A708-A9733945E532}|AgendaINCL_6376115\\AgendaINCL_6376115.csproj|solutionrelative:agendaincl_6376115\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\rodri\\Desktop\\3\u00B0 DS A\\Prof. Javier\\MODULO I\\FORMULARIOS\\AgendaINCL_6376115\\AgendaINCL_6376115\\ViewModels\\MainViewModel.cs",
+              "RelativeDocumentMoniker": "AgendaINCL_6376115\\ViewModels\\MainViewModel.cs",
+              "ToolTip": "C:\\Users\\rodri\\Desktop\\3\u00B0 DS A\\Prof. Javier\\MODULO I\\FORMULARIOS\\AgendaINCL_6376115\\AgendaINCL_6376115\\ViewModels\\MainViewModel.cs",
+              "RelativeToolTip": "AgendaINCL_6376115\\ViewModels\\MainViewModel.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAkwFUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-10T03:57:46.712Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "RelayCommand.cs",
+              "DocumentMoniker": "C:\\Users\\rodri\\Desktop\\3\u00B0 DS A\\Prof. Javier\\MODULO I\\FORMULARIOS\\AgendaINCL_6376115\\AgendaINCL_6376115\\Commands\\RelayCommand.cs",
+              "RelativeDocumentMoniker": "AgendaINCL_6376115\\Commands\\RelayCommand.cs",
+              "ToolTip": "C:\\Users\\rodri\\Desktop\\3\u00B0 DS A\\Prof. Javier\\MODULO I\\FORMULARIOS\\AgendaINCL_6376115\\AgendaINCL_6376115\\Commands\\RelayCommand.cs",
+              "RelativeToolTip": "AgendaINCL_6376115\\Commands\\RelayCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-10T03:57:08.374Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AgendaINCL_6376115",
+              "DocumentMoniker": "C:\\Users\\rodri\\Desktop\\3\u00B0 DS A\\Prof. Javier\\MODULO I\\FORMULARIOS\\AgendaINCL_6376115\\AgendaINCL_6376115\\AgendaINCL_6376115.csproj",
+              "RelativeDocumentMoniker": "AgendaINCL_6376115\\AgendaINCL_6376115.csproj",
+              "ToolTip": "C:\\Users\\rodri\\Desktop\\3\u00B0 DS A\\Prof. Javier\\MODULO I\\FORMULARIOS\\AgendaINCL_6376115\\AgendaINCL_6376115\\AgendaINCL_6376115.csproj",
+              "RelativeToolTip": "AgendaINCL_6376115\\AgendaINCL_6376115.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-06-10T03:56:11.546Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Contacto.cs",
+              "DocumentMoniker": "C:\\Users\\rodri\\Desktop\\3\u00B0 DS A\\Prof. Javier\\MODULO I\\FORMULARIOS\\AgendaINCL_6376115\\AgendaINCL_6376115\\Models\\Contacto.cs",
+              "RelativeDocumentMoniker": "AgendaINCL_6376115\\Models\\Contacto.cs",
+              "ToolTip": "C:\\Users\\rodri\\Desktop\\3\u00B0 DS A\\Prof. Javier\\MODULO I\\FORMULARIOS\\AgendaINCL_6376115\\AgendaINCL_6376115\\Models\\Contacto.cs",
+              "RelativeToolTip": "AgendaINCL_6376115\\Models\\Contacto.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAmwA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-10T03:54:42.53Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\rodri\\Desktop\\3\u00B0 DS A\\Prof. Javier\\MODULO I\\FORMULARIOS\\AgendaINCL_6376115\\AgendaINCL_6376115\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "AgendaINCL_6376115\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\rodri\\Desktop\\3\u00B0 DS A\\Prof. Javier\\MODULO I\\FORMULARIOS\\AgendaINCL_6376115\\AgendaINCL_6376115\\MainWindow.xaml",
+              "RelativeToolTip": "AgendaINCL_6376115\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-06-10T03:52:54.718Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\rodri\\Desktop\\3\u00B0 DS A\\Prof. Javier\\MODULO I\\FORMULARIOS\\AgendaINCL_6376115\\AgendaINCL_6376115\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "AgendaINCL_6376115\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\rodri\\Desktop\\3\u00B0 DS A\\Prof. Javier\\MODULO I\\FORMULARIOS\\AgendaINCL_6376115\\AgendaINCL_6376115\\MainWindow.xaml.cs",
+              "RelativeToolTip": "AgendaINCL_6376115\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-10T03:52:53.069Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
